@@ -1,0 +1,52 @@
+AMI – Amazon Machine Image
+
+An AMI (Amazon Machine Image) is a pre-configured template used to launch EC2 virtual servers in AWS.
+
+It contains:
+
+Operating system (Linux, Windows, etc.).
+
+Application server and installed software.
+
+Required configurations.
+
+Storage volume information.
+
+Launch permissions.
+
+Types of AMI
+Amazon-provided AMI: Provided by AWS.
+
+Marketplace AMI: Provided by third-party vendors.
+
+Community AMI: Shared by other AWS users.
+
+Custom AMI: Created by users based on their requirements.
+
+How to create an AMI
+Open AWS Management Console.
+
+Go to EC2.
+
+Select an EC2 instance.
+
+Click Actions.
+
+Select Image and templates.
+
+Click Create image.
+
+Enter the AMI name.
+
+Click Create image.
+
+Advantages of AMI
+Quickly launch EC2 instances.
+
+Create identical server environments.
+
+Backup and recovery.
+
+Easy application deployment.
+
+Scale applications efficiently.
